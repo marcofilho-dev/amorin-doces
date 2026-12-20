@@ -1750,16 +1750,24 @@ a {
   }
 }
 
-/* Faz o fundo inferior atrás da barra da URL do iPhone ficar da cor do rodapé */
-html {
-  background-color: #3e2621;
+/* Corrige de vez a faixa branca no final da tela no Safari (iPhone) */
+html,
+body {
+  background-color: #3e2621; /* mesma cor do rodapé */
+  overflow-x: clip; /* clip não corta o fundo nem quebra o sticky */
 }
 
-body {
+header,
+main,
+section,
+.ticker {
   background-color: var(--bg);
 }
 
 footer {
+  position: relative;
+  background-color: #3e2621;
   margin-bottom: 0;
-  box-shadow: 0 200px 0 200px #3e2621;
+  padding-bottom: calc(40px + env(safe-area-inset-bottom));
 }
+
