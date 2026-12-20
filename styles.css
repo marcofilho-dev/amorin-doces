@@ -1811,5 +1811,11 @@ footer {
     height: 42px;
   }
 }
+@media (max-width: 720px) {
+  .header .nav .btn,
+  .header .nav .btn-primary {
+    display: none;
+  }
+}
 
 
