@@ -36,6 +36,17 @@ document.addEventListener('click', (event) => {
     menuToggle?.setAttribute('aria-label', 'Abrir menu');
   }
 });
+// Botão voltar ao topo
+const backToTopBtn = document.querySelector('#back-to-top');
+
+window.addEventListener('scroll', () => {
+  if (!backToTopBtn) return;
+  backToTopBtn.classList.toggle('show', window.scrollY > 400);
+}, { passive: true });
+
+backToTopBtn?.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
 
 
 // =========================================================
