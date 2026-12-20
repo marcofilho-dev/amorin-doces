@@ -1727,3 +1727,36 @@ a {
     max-height: none;
   }
 }
+/* Garante o loop contínuo da barra inclusive no iPhone */
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: amorin-marquee 22s linear infinite !important;
+}
+
+@keyframes amorin-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+/* Remove a faixa branca abaixo do rodapé no Safari/iPhone */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+footer {
+  margin-bottom: 0;
+  padding-bottom: calc(36px + env(safe-area-inset-bottom));
+}
