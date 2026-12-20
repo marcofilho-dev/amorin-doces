@@ -1727,20 +1727,21 @@ a {
     max-height: none;
   }
 }
-/* Garante o loop contínuo da barra inclusive no iPhone */
-.marquee {
+/* Loop contínuo da barra de destaques */
+.ticker {
   overflow: hidden;
   width: 100%;
 }
 
-.marquee-track {
+.ticker-track {
   display: flex;
+  align-items: center;
   width: max-content;
   will-change: transform;
-  animation: amorin-marquee 22s linear infinite !important;
+  animation: amorin-ticker 24s linear infinite !important;
 }
 
-@keyframes amorin-marquee {
+@keyframes amorin-ticker {
   0% {
     transform: translate3d(0, 0, 0);
   }
@@ -1748,15 +1749,17 @@ a {
     transform: translate3d(-50%, 0, 0);
   }
 }
-/* Remove a faixa branca abaixo do rodapé no Safari/iPhone */
-html,
+
+/* Faz o fundo inferior atrás da barra da URL do iPhone ficar da cor do rodapé */
+html {
+  background-color: #3e2621;
+}
+
 body {
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
+  background-color: var(--bg);
 }
 
 footer {
   margin-bottom: 0;
-  padding-bottom: calc(36px + env(safe-area-inset-bottom));
+  box-shadow: 0 200px 0 200px #3e2621;
 }
