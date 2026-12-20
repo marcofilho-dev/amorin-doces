@@ -1836,5 +1836,19 @@ footer {
   font-weight: 700;
   letter-spacing: 0.08em;
 }
+/* Trava a rolagem horizontal no celular sem quebrar o sticky nem o rodapé */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+main,
+.hero,
+.hero-art {
+  overflow-x: clip;
+  max-width: 100%;
+}
 
 
