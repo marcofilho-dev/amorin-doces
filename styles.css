@@ -1817,18 +1817,19 @@ footer {
     display: none;
   }
 }
-/* Afasta o selo inferior da logo para não cobrir o nome "Amorim" */
+/* Posiciona o selo inferior abraçando a borda da logo, sem cobrir o nome */
 .floating-note.note-bottom {
-  bottom: -18px;
-  right: -12px;
+  bottom: 0;
+  right: 0;
 }
 
 @media (max-width: 720px) {
   .floating-note.note-bottom {
-    bottom: -24px;
-    right: -6px;
+    bottom: 6px;
+    right: 6px;
   }
 }
+
 /* Aumenta o destaque de "TAMANHO P" e "TAMANHO M" */
 .size-card .cat-tag {
   font-size: 16px;
