@@ -304,7 +304,7 @@ cartSendBtn?.addEventListener('click', () => {
     lines.push(`*Observações:* ${notes}`);
   }
 
-  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+  const url = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(lines.join('\n'))}`;
   window.open(url, '_blank', 'noopener');
 });
 
