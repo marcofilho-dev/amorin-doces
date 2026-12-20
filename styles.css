@@ -1697,3 +1697,33 @@ a {
   color: #c62828;
   font-weight: 700;
 }
+/* Garante que as logos fiquem sempre perfeitamente redondas */
+.brand img {
+  flex-shrink: 0;
+  aspect-ratio: 1 / 1;
+}
+
+.art-circle {
+  width: 330px;
+  height: 330px;
+  max-width: 75vw;
+  max-height: 75vw;
+  flex-shrink: 0;
+}
+
+.art-circle img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+@media (max-width: 720px) {
+  .art-circle {
+    width: 230px;
+    height: 230px;
+    max-width: none;
+    max-height: none;
+  }
+}

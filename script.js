@@ -17,6 +17,26 @@ nav?.querySelectorAll('a').forEach(link => {
     menuToggle?.setAttribute('aria-label', 'Abrir menu');
   });
 });
+// Fecha o menu mobile ao rolar a página
+window.addEventListener('scroll', () => {
+  if (nav?.classList.contains('open')) {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Abrir menu');
+  }
+}, { passive: true });
+
+// Fecha o menu mobile ao tocar fora dele
+document.addEventListener('click', (event) => {
+  if (!nav?.classList.contains('open')) return;
+  const clickedInsideHeader = event.target.closest('.header');
+  if (!clickedInsideHeader) {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Abrir menu');
+  }
+});
+
 
 // =========================================================
 // FILTRO DO CARDÁPIO
