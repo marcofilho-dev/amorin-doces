@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Amor'in Doces por Chrislayne Amorim — doces artesanais em Recife. Confira nosso cardápio e peça pelo WhatsApp.">
+  <meta name="description" content="Amor'in Doces por Chrislayne Amorim — doces artesanais, bolos por encomenda e sobremesas em Jaboatão dos Guararapes e Grande Recife. Confira nosso cardápio e peça pelo WhatsApp.">
   <meta name="theme-color" content="#3e2621">
   <link rel="canonical" href="https://amorin-doces.vercel.app/">
 
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="Amor'in Doces">
   <meta property="og:url" content="https://amorin-doces.vercel.app/">
   <meta property="og:title" content="Amor'in Doces | por Chrislayne Amorim">
-  <meta property="og:description" content="Doces artesanais feitos com carinho em Recife. Escolha seus favoritos e peça direto no WhatsApp.">
+  <meta property="og:description" content="Doces artesanais feitos com carinho em Jaboatão dos Guararapes e Grande Recife. Escolha seus favoritos e peça direto no WhatsApp.">
   <meta property="og:image" content="https://amorin-doces.vercel.app/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -29,10 +29,11 @@
     "@context": "https://schema.org",
     "@type": "Bakery",
     "name": "Amor'in Doces",
-    "description": "Doces artesanais, bolos por encomenda e sobremesas por Chrislayne Amorim.",
+    "description": "Doces artesanais, bolos por encomenda e sobremesas por Chrislayne Amorim em Jaboatão dos Guararapes e Grande Recife.",
     "url": "https://amorin-doces.vercel.app/",
     "image": "https://amorin-doces.vercel.app/assets/og-image.jpg",
     "telephone": "+5581985100863",
+    "priceRange": "$",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Av. Bom Jesus, 40 - Zumbi do Pacheco",
@@ -40,6 +41,14 @@
       "addressRegion": "PE",
       "addressCountry": "BR"
     },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Thursday", "Friday", "Saturday"],
+        "opens": "15:00",
+        "closes": "19:00"
+      }
+    ],
     "sameAs": ["https://www.instagram.com/amorimdocesrecife/"]
   }
   </script>
@@ -51,26 +60,26 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 
-
 <body>
   <button type="button" class="back-to-top" id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
 
   <div class="announcement-bar"><span>✨</span> Um carinho em forma de doce <span>✨</span></div>
+
   <header class="header">
     <div class="container header-inner">
       <a href="#inicio" class="brand">
-        <img src="assets/logo-amorin.webp" alt="Logo Amor'in Doces">
+        <img src="assets/logo-amorin.webp" alt="Logo Amor'in Doces" width="48" height="48" decoding="async">
         <div>
           <strong>Amor'in Doces</strong>
           <span>por Chrislayne Amorim</span>
         </div>
       </a>
 
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav" aria-label="Navegação principal">
+      <nav class="nav" id="main-nav" aria-label="Navegação principal">
         <a href="#cardapio">Cardápio</a>
         <a href="#bolos-encomenda">Bolos</a>
         <a href="#encomendas">Como encomendar</a>
@@ -85,30 +94,34 @@
     <section class="hero" id="inicio">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <div class="pill-row">
-          </div>
           <p class="hero-kicker">BEM-VINDO(A) AO NOSSO CANTINHO DOCE</p>
           <h1>Tem dias que pedem<br><em>um docinho.</em></h1>
           <p class="hero-sub">Bolos, sobremesas e doces artesanais preparados com carinho por Chrislayne Amorim. Escolha seu favorito e faça seu pedido!</p>
-          <div class="hero-footnote"><span class="tiny-heart">♥</span> Produção artesanal, sabor que abraça.</div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cardapio">Ver cardápio</a>
+            <a class="btn btn-outline" href="#bolos-encomenda">Encomendar bolo</a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-heart" aria-hidden="true">♥</span> Produção artesanal, sabor que abraça.</div>
         </div>
         <div class="hero-art" aria-label="Amor'in Doces, feito com carinho">
-          <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✧</div>
-          <div class="art-circle"><img src="assets/logo-amorin.webp" alt="Amor'in Doces por Chrislayne Amorim"></div>
-          <div class="floating-note note-top"><span>feito com</span><strong>♥ amor</strong></div>
-          <div class="floating-note note-bottom"><span>um mimo</span><strong>para adoçar</strong></div>
-          <span class="art-cookie cookie-one">🍪</span><span class="art-cookie cookie-two">🍓</span>
+          <div class="art-spark spark-one" aria-hidden="true">✦</div>
+          <div class="art-spark spark-two" aria-hidden="true">✧</div>
+          <div class="art-circle"><img src="assets/logo-amorin.webp" alt="Amor'in Doces por Chrislayne Amorim" width="330" height="330" fetchpriority="high" decoding="async"></div>
+          <div class="floating-note note-top" aria-hidden="true"><span>feito com</span><strong>♥ amor</strong></div>
+          <div class="floating-note note-bottom" aria-hidden="true"><span>um mimo</span><strong>para adoçar</strong></div>
+          <span class="art-cookie cookie-one" aria-hidden="true">🍪</span>
+          <span class="art-cookie cookie-two" aria-hidden="true">🍓</span>
         </div>
       </div>
       <div class="hero-bottom-wave" aria-hidden="true"></div>
     </section>
 
-    <div class="ticker" aria-label="Destaques da Amor'in">
-    <div class="ticker-track">
-    <span>BOLOS POR ENCOMENDA</span><b>✦</b><span>DOCES ARTESANAIS</span><b>✦</b><span>FEITO COM CARINHO</span><b>✦</b><span>UM PEDACINHO DE FELICIDADE</span><b>✦</b><span>BOLOS POR ENCOMENDA</span><b>✦</b><span>DOCES ARTESANAIS</span><b>✦</b><span>FEITO COM CARINHO</span><b>✦</b><span>UM PEDACINHO DE FELICIDADE</span><b>✦</b>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>BOLOS POR ENCOMENDA</span><b>✦</b><span>DOCES ARTESANAIS</span><b>✦</b><span>FEITO COM CARINHO</span><b>✦</b><span>UM PEDACINHO DE FELICIDADE</span><b>✦</b>
+        <span>BOLOS POR ENCOMENDA</span><b>✦</b><span>DOCES ARTESANAIS</span><b>✦</b><span>FEITO COM CARINHO</span><b>✦</b><span>UM PEDACINHO DE FELICIDADE</span><b>✦</b>
+      </div>
     </div>
-    </div>
-
 
     <!-- CARDÁPIO / CATÁLOGO -->
     <section class="catalog" id="cardapio">
@@ -118,229 +131,189 @@
           <h2>Nosso cantinho <em>doce</em></h2>
           <p class="section-sub">Tem sempre uma delícia esperando por você. 💗</p>
         </div>
+
         <div class="filter-bar" role="tablist" aria-label="Filtrar categorias">
-          <button class="filter-btn active" data-filter="todos">Tudo</button>
-          <button class="filter-btn" data-filter="vulcoes">Mini Vulcões</button>
-          <button class="filter-btn" data-filter="tortas">Tortas &amp; Fatias</button>
-          <button class="filter-btn" data-filter="brownies">Brownies</button>
-          <button class="filter-btn" data-filter="docinhos">Docinhos &amp; Especiais</button>
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="todos">Tudo</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="vulcoes">Mini Vulcões</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tortas">Tortas &amp; Fatias</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="brownies">Brownies</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="docinhos">Docinhos &amp; Especiais</button>
         </div>
 
+        <!-- Quando tiver fotos reais, substitua o <span class="product-emoji">...</span> por <img src="assets/foto.webp" alt="..." loading="lazy"> dentro de .product-media -->
         <div class="catalog-grid">
           <!-- DESTAQUE: MINI VULCÕES -->
-          <article class="product-card product-featured" data-category="vulcoes">
+          <article class="product-card product-featured" data-category="vulcoes" data-name="Mini Vulcão" data-price="15.00">
             <div class="product-media media-tone-1">
               <span class="price-tag">R$ 15,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍰</span>
             </div>
             <div class="product-body">
               <div class="product-head">
                 <span class="cat-tag">MINI VULCÕES</span>
                 <h3>Mini Vulcão</h3>
               </div>
-              <p class="product-desc">Sabores disponíveis:</p>
-              <ul class="flavor-list">
-                <li>Chocolate</li>
-                <li>Ninho com Nutella</li>
-                <li>Bem casado</li>
-                <li>Ninho com morango</li>
-                <li>Abacaxi com coco</li>
-                <li>Maracujá com chocolate</li>
-                <li>Ferrero</li>
-                <li>Red Velvet</li>
-                <li>Doce de leite com crocante</li>
-              </ul>
-              <label class="flavor-label" for="sabor-vulcao">Escolha o sabor:</label>
-              <select id="sabor-vulcao" class="flavor-select">
-              <option value="Chocolate">Chocolate</option>
-              <option value="Ninho com Nutella">Ninho com Nutella</option>
-              <option value="Bem casado">Bem casado</option>
-              <option value="Ninho com morango">Ninho com morango</option>
-              <option value="Abacaxi com coco">Abacaxi com coco</option>
-              <option value="Maracujá com chocolate">Maracujá com chocolate</option>
-              <option value="Ferrero">Ferrero</option>
-              <option value="Red Velvet">Red Velvet</option>
-              <option value="Doce de leite com crocante">Doce de leite com crocante</option>
-              </select>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20Mini%20Vulc%C3%A3o%20%28R%24%2015%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir no WhatsApp
-              </a>
+              <p class="flavor-label">Escolha o sabor:</p>
+              <div class="flavor-chips" role="group" aria-label="Sabores de Mini Vulcão">
+                <button type="button" class="flavor-chip active" aria-pressed="true" data-flavor="Chocolate">Chocolate</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ninho com Nutella">Ninho com Nutella</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Bem casado">Bem casado</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ninho com morango">Ninho com morango</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Abacaxi com coco">Abacaxi com coco</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Maracujá com chocolate">Maracujá com chocolate</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ferrero">Ferrero</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Red Velvet">Red Velvet</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Doce de leite com crocante">Doce de leite com crocante</button>
+              </div>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- BOMBOM DE BROWNIE -->
-          <article class="product-card" data-category="brownies">
+          <article class="product-card" data-category="brownies" data-name="Bombom de Brownie" data-price="10.00">
             <div class="product-media media-tone-2">
               <span class="price-tag">R$ 10,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍫</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">BROWNIES</span>
               <h3>Bombom de Brownie</h3>
-              <ul class="flavor-list compact">
-                <li>Chocolate</li>
-                <li>Bem casado</li>
-                <li>Ninho</li>
-                <li>Ninho com Nutella</li>
-                <li>Maracujá</li>
-                <li>Ferrero</li>
-              </ul>
-              <label class="flavor-label" for="sabor-brownie">Escolha o sabor:</label>
-                <select id="sabor-brownie" class="flavor-select">
-                <option value="Chocolate">Chocolate</option>
-                <option value="Bem casado">Bem casado</option>
-                <option value="Ninho">Ninho</option>
-                <option value="Ninho com Nutella">Ninho com Nutella</option>
-                <option value="Maracujá">Maracujá</option>
-                <option value="Ferrero">Ferrero</option>
-              </select>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Bombom%20de%20Brownie%20%28R%24%2010%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <p class="flavor-label">Escolha o sabor:</p>
+              <div class="flavor-chips compact" role="group" aria-label="Sabores de Bombom de Brownie">
+                <button type="button" class="flavor-chip active" aria-pressed="true" data-flavor="Chocolate">Chocolate</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Bem casado">Bem casado</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ninho">Ninho</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ninho com Nutella">Ninho com Nutella</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Maracujá">Maracujá</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-flavor="Ferrero">Ferrero</button>
+              </div>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- MINI BOMBONS DE BROWNIE -->
-          <article class="product-card" data-category="brownies">
+          <article class="product-card" data-category="brownies" data-name="Mini Bombons de Brownie" data-price="8.00">
             <div class="product-media media-tone-3">
               <span class="price-tag">R$ 8,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍬</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">BROWNIES</span>
               <h3>Mini Bombons de Brownie</h3>
               <p class="product-desc">Versão mini, macia e chocolatuda.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Mini%20Bombons%20de%20Brownie%20%28R%24%208%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- TORTA COOKIE -->
-          <article class="product-card" data-category="tortas">
+          <article class="product-card" data-category="tortas" data-name="Torta Cookie" data-price="12.00">
             <div class="product-media media-tone-4">
               <span class="price-tag">R$ 12,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍪</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">TORTAS &amp; FATIAS</span>
               <h3>Torta Cookie</h3>
               <p class="product-desc">Massa amanteigada de cookie com recheio cremoso.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Torta%20Cookie%20%28R%24%2012%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- TORTA DE LIMÃO -->
-          <article class="product-card" data-category="tortas">
+          <article class="product-card" data-category="tortas" data-name="Torta de Limão" data-price="10.00">
             <div class="product-media media-tone-5">
               <span class="price-tag">R$ 10,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍋</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">TORTAS &amp; FATIAS</span>
               <h3>Torta de Limão</h3>
               <p class="product-desc">Equilíbrio perfeito entre o doce e o cítrico.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Torta%20de%20Lim%C3%A3o%20%28R%24%2010%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- FATIA BOLO DE NOIVA -->
-          <article class="product-card" data-category="tortas">
+          <article class="product-card" data-category="tortas" data-name="Fatia Bolo de Noiva" data-price="15.00">
             <div class="product-media media-tone-2">
               <span class="price-tag">R$ 15,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍰</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">TORTAS &amp; FATIAS</span>
               <h3>Fatia Bolo de Noiva</h3>
               <p class="product-desc">Clássico pernambucano, úmido e marcante.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Fatia%20de%20Bolo%20de%20Noiva%20%28R%24%2015%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- MINI BOLO DE NOIVA -->
-          <article class="product-card" data-category="tortas">
+          <article class="product-card" data-category="tortas" data-name="Mini Bolo de Noiva" data-price="18.00">
             <div class="product-media media-tone-1">
               <span class="price-tag">R$ 18,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🎂</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">TORTAS &amp; FATIAS</span>
               <h3>Mini Bolo de Noiva</h3>
               <p class="product-desc">Ideal para presentear ou se deliciar.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Mini%20Bolo%20de%20Noiva%20%28R%24%2018%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- FATIA DE PUDIM -->
-          <article class="product-card" data-category="tortas">
+          <article class="product-card" data-category="tortas" data-name="Fatia de Pudim" data-price="8.00">
             <div class="product-media media-tone-4">
               <span class="price-tag">R$ 8,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍮</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">TORTAS &amp; FATIAS</span>
               <h3>Fatia de Pudim</h3>
               <p class="product-desc">Cremoso na medida certa com calda dourada.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Fatia%20de%20Pudim%20%28R%24%208%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- MORANGO CRAVEJADO -->
-          <article class="product-card" data-category="docinhos">
+          <article class="product-card" data-category="docinhos" data-name="Morango Cravejado" data-price="10.00">
             <div class="product-media media-tone-3">
               <span class="price-tag">R$ 10,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍓</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">ESPECIAIS</span>
               <h3>Morango Cravejado</h3>
               <p class="product-desc">Morango fresquinho envolto em doce artesanal.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Morango%20Cravejado%20%28R%24%2010%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- DUPLA DE COXINHA DE MORANGO -->
-          <article class="product-card" data-category="docinhos">
+          <article class="product-card" data-category="docinhos" data-name="Dupla de Coxinha de Morango" data-price="12.00">
             <div class="product-media media-tone-1">
               <span class="price-tag">R$ 12,00</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🍓</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">ESPECIAIS</span>
               <h3>Dupla de Coxinha de Morango</h3>
               <p class="product-desc">Duas unidades irresistíveis de morango.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20Dupla%20de%20Coxinha%20de%20Morango%20%28R%24%2012%2C00%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Pedir
-              </a>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
 
           <!-- DOCINHOS -->
-          <article class="product-card" data-category="docinhos">
+          <article class="product-card" data-category="docinhos" data-name="Docinhos Variados" data-price="1.50">
             <div class="product-media media-tone-5">
               <span class="price-tag">R$ 1,50 / un.</span>
-              <span class="media-label">FOTO DO PRODUTO</span>
+              <span class="product-emoji" aria-hidden="true">🧁</span>
             </div>
             <div class="product-body">
               <span class="cat-tag">DOCINHOS</span>
               <h3>Docinhos Variados</h3>
-              <p class="product-desc">Bem casado, brigadeiro e outros sabores. Consulte as opções do dia.</p>
-              <a class="btn btn-soft btn-block" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20os%20sabores%20de%20docinhos%20%28R%24%201%2C50%20un.%29.%20%F0%9F%98%8A" target="_blank" rel="noopener">
-                Consultar sabores
-              </a>
+              <p class="product-desc">Bem casado, brigadeiro e outros sabores. Informe nas observações ou consulte no WhatsApp.</p>
+              <button type="button" class="btn btn-soft btn-block add-to-cart-btn">Adicionar ao pedido</button>
             </div>
           </article>
         </div>
@@ -348,70 +321,160 @@
         <p class="catalog-note">* Consulte a disponibilidade dos sabores e itens do dia diretamente no WhatsApp.</p>
       </div>
     </section>
-        <!-- BOLOS PARA ENCOMENDA -->
+
+    <!-- BOLOS PARA ENCOMENDA -->
     <section class="cakes-section" id="bolos-encomenda">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">SOB ENCOMENDA</span>
           <h2>Bolos para <em>Encomenda</em></h2>
-          <p class="section-sub">Escolha <strong>1 sabor de massa</strong> e até <strong>2 sabores de recheios</strong> para montar o seu bolo.</p>
+          <p class="section-sub">Toque nas opções para montar o seu bolo: escolha o <strong>tamanho</strong>, <strong>1 massa</strong> e até <strong>2 recheios</strong>.</p>
         </div>
 
-        <div class="cake-sizes">
-          <div class="size-card">
+        <div class="cake-sizes" role="group" aria-label="Escolha o tamanho do bolo">
+          <button type="button" class="size-card cake-size-btn active" aria-pressed="true" data-cake-size="P (aprox. 1,5 kg)" data-cake-price="100.00">
             <span class="cat-tag">TAMANHO P</span>
             <h3>1,500 kg <span>aprox.</span></h3>
             <strong class="size-price">R$ 100,00</strong>
-          </div>
-          <div class="size-card size-card-accent">
+          </button>
+          <button type="button" class="size-card size-card-accent cake-size-btn" aria-pressed="false" data-cake-size="M (aprox. 2,5 kg)" data-cake-price="180.00">
             <span class="cat-tag">TAMANHO M</span>
             <h3>2,500 kg <span>aprox.</span></h3>
             <strong class="size-price">R$ 180,00</strong>
+          </button>
+        </div>
+
+        <div class="cake-builder">
+          <aside class="cake-preview-card" aria-label="Prévia ilustrativa do bolo sendo montado">
+            <div class="cake-preview-head">
+              <span class="cat-tag">PRÉVIA DO SEU BOLO</span>
+              <span class="cake-size-badge" id="cake-preview-size">P • 1,5 kg</span>
+            </div>
+
+            <div class="cake-stage" id="cake-stage" data-size="P" data-massa="Chocolate" data-jam="" data-topper="false">
+              <span class="cake-sparkle sp-1" aria-hidden="true">✦</span>
+              <span class="cake-sparkle sp-2" aria-hidden="true">✧</span>
+              <span class="cake-sparkle sp-3" aria-hidden="true">♥</span>
+
+              <div class="cake-model" id="cake-model">
+                <div class="cake-topper-art" aria-hidden="true">
+                  <div class="topper-stick"></div>
+                  <div class="topper-banner"><span>♥ Parabéns</span></div>
+                </div>
+
+                <div class="cake-jam-layer" id="cake-jam-layer" aria-hidden="true">
+                  <span class="jam-drip d1"></span>
+                  <span class="jam-drip d2"></span>
+                  <span class="jam-drip d3"></span>
+                  <span class="jam-drip d4"></span>
+                </div>
+
+                <div class="cake-frosting" aria-hidden="true">
+                  <span class="frosting-puff p1"></span>
+                  <span class="frosting-puff p2"></span>
+                  <span class="frosting-puff p3"></span>
+                  <span class="frosting-puff p4"></span>
+                  <span class="frosting-puff p5"></span>
+                </div>
+
+                <div class="cake-sponge sponge-top" data-layer="massa" aria-hidden="true"></div>
+                <div class="cake-filling filling-top" id="cake-filling-top" data-empty="true" aria-hidden="true"></div>
+                <div class="cake-sponge sponge-mid" data-layer="massa" aria-hidden="true"></div>
+                <div class="cake-filling filling-bottom" id="cake-filling-bottom" data-empty="true" aria-hidden="true"></div>
+                <div class="cake-sponge sponge-base" data-layer="massa" aria-hidden="true"></div>
+              </div>
+
+              <div class="cake-plate" aria-hidden="true">
+                <div class="plate-rim"></div>
+                <div class="plate-foot"></div>
+              </div>
+            </div>
+
+            <div class="cake-legend" id="cake-legend">
+              <div class="legend-item">
+                <span class="legend-dot" id="legend-massa-dot"></span>
+                <span id="legend-massa-text">Massa: Chocolate</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot" id="legend-filling-dot-1"></span>
+                <span id="legend-filling-text">Recheios: escolha até 2</span>
+              </div>
+              <div class="legend-item" id="legend-jam-row" hidden>
+                <span class="legend-dot" id="legend-jam-dot"></span>
+                <span id="legend-jam-text">Geleia: —</span>
+              </div>
+            </div>
+            <p class="cake-preview-note">Ilustração interativa • a decoração final é combinada no WhatsApp.</p>
+          </aside>
+
+          <div class="cake-options-grid">
+            <div class="option-card">
+              <h3>Massas <small>escolha 1</small></h3>
+              <div class="flavor-chips cake-group" data-cake-group="massa" role="group" aria-label="Massas do bolo">
+                <button type="button" class="flavor-chip active" aria-pressed="true" data-value="Chocolate">Chocolate</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Branca">Branca</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Red Velvet">Red Velvet</button>
+              </div>
+            </div>
+
+            <div class="option-card">
+              <h3>Recheios tradicionais <small id="filling-counter">0/2 selecionados</small></h3>
+              <div class="flavor-chips cake-group" data-cake-group="recheio" role="group" aria-label="Recheios tradicionais">
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Chocolate">Chocolate</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Ninho">Ninho</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Beijinho">Beijinho</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Bem casado">Bem casado</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Doce de leite">Doce de leite</button>
+              </div>
+            </div>
+
+            <div class="option-card">
+              <h3>Recheios especiais <small>acréscimo no valor</small></h3>
+              <div class="flavor-chips cake-group" data-cake-group="recheio" role="group" aria-label="Recheios especiais">
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Ninho com Nutella" data-extra="true">Ninho com Nutella</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Doce de leite com crocante" data-extra="true">Doce de leite com crocante</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Ovomaltine" data-extra="true">Ovomaltine</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Maracujá" data-extra="true">Maracujá</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Tipo Ferrero" data-extra="true">Tipo Ferrero</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Laka" data-extra="true">Laka</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Oreo" data-extra="true">Oreo</button>
+              </div>
+            </div>
+
+            <div class="option-card">
+              <h3>Geleias artesanais <small>opcional • acréscimo</small></h3>
+              <div class="flavor-chips cake-group" data-cake-group="geleia" role="group" aria-label="Geleias artesanais">
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Morango" data-extra="true">Morango</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Frutas vermelhas" data-extra="true">Frutas vermelhas</button>
+                <button type="button" class="flavor-chip" aria-pressed="false" data-value="Doce de abacaxi" data-extra="true">Doce de abacaxi</button>
+              </div>
+              <div class="cake-topper-row">
+                <label class="topper-toggle">
+                  <input type="checkbox" id="cake-topper">
+                  <span>Quero adicionar <strong>topper de bolo</strong> (valor sob consulta)</span>
+                </label>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="cake-options-grid">
-          <div class="option-card">
-            <h3>Massas</h3>
-            <ul class="flavor-list">
-              <li>Chocolate</li>
-              <li>Branca</li>
-              <li>Red Velvet</li>
-            </ul>
+        <div class="cake-summary" id="cake-summary" aria-live="polite">
+          <div class="cake-summary-copy">
+            <span class="cat-tag">SEU BOLO</span>
+            <p id="cake-summary-text">Tamanho P (aprox. 1,5 kg) • Massa: Chocolate • Recheios: a escolher</p>
+            <div class="cake-date-row">
+              <label for="cake-date">Data desejada <small>(mín. 5 dias de antecedência)</small></label>
+              <input type="date" id="cake-date" aria-describedby="cake-date-hint">
+              <span class="cake-date-hint" id="cake-date-hint"></span>
+            </div>
           </div>
-
-          <div class="option-card">
-            <h3>Recheios tradicionais</h3>
-            <ul class="flavor-list">
-              <li>Chocolate</li>
-              <li>Ninho</li>
-              <li>Beijinho</li>
-              <li>Bem casado</li>
-              <li>Doce de leite</li>
-            </ul>
+          <div class="cake-summary-price">
+            <strong id="cake-summary-price">R$ 100,00</strong>
+            <span id="cake-summary-note">valor base</span>
           </div>
-
-          <div class="option-card">
-            <h3>Recheios especiais <small>acréscimo no valor</small></h3>
-            <ul class="flavor-list">
-              <li>Ninho com Nutella</li>
-              <li>Doce de leite com crocante</li>
-              <li>Ovomaltine</li>
-              <li>Maracujá</li>
-              <li>Tipo Ferrero</li>
-              <li>Laka</li>
-              <li>Oreo</li>
-            </ul>
-          </div>
-
-          <div class="option-card">
-            <h3>Geleias artesanais <small>acréscimo no valor</small></h3>
-            <ul class="flavor-list">
-              <li>Morango</li>
-              <li>Frutas vermelhas</li>
-              <li>Doce de abacaxi</li>
-            </ul>
-          </div>
+          <a class="btn btn-primary" id="cake-wa-btn" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%20um%20bolo%20da%20Amor%27in%20Doces%20%F0%9F%98%8A" target="_blank" rel="noopener">
+            Encomendar bolo
+          </a>
         </div>
 
         <div class="cake-notes">
@@ -423,12 +486,6 @@
             <strong>Topper de bolo</strong>
             <p>Topper à parte — envie um modelo de inspiração no WhatsApp para consulta de valor.</p>
           </div>
-        </div>
-
-        <div class="cake-cta">
-          <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5581985100863&amp;text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%20um%20bolo%20da%20Amor%27in%20Doces%20%F0%9F%98%8A%0ATamanho%20%28P%20ou%20M%29%3A%20%0AMassa%3A%20%0ARecheios%20%28at%C3%A9%202%29%3A%20%0AGeleia%20%28opcional%29%3A%20%0ATopper%20%28sim%2Fn%C3%A3o%29%3A%20%0AData%20desejada%3A%20" target="_blank" rel="noopener">
-            Encomendar bolo
-          </a>
         </div>
       </div>
     </section>
@@ -460,7 +517,8 @@
         </div>
       </div>
     </section>
-        <!-- DESTAQUE INSTAGRAM -->
+
+    <!-- DESTAQUE INSTAGRAM -->
     <section class="insta-section" id="instagram">
       <div class="container">
         <div class="insta-card">
@@ -483,13 +541,13 @@
       </div>
     </section>
 
-
     <!-- HORÁRIOS E ENDEREÇO -->
     <section class="location-section" id="horarios">
       <div class="container location-grid">
         <div class="info-box">
           <span class="eyebrow">HORÁRIO DE FUNCIONAMENTO</span>
           <h2>Quando estamos <em>atendendo</em></h2>
+          <div class="hours-status" id="hours-status" aria-live="polite" hidden></div>
           <ul class="hours-list">
             <li><span><strong>Quinta-feira</strong></span><strong>15h às 19h</strong></li>
             <li><span><strong>Sexta-feira</strong></span><strong>15h às 19h</strong></li>
@@ -497,22 +555,21 @@
             <li class="muted-row"><span>Domingo a Quarta</span><strong>Fechado</strong></li>
           </ul>
         </div>
-        
+
         <div class="info-box info-box-accent" id="contato">
           <span class="eyebrow">ONDE ESTAMOS &amp; CONTATO</span>
-          <h2>Venha retirar ou <em> levamos até você</em></h2>
-          <p class="address"><strong>Av. Bom Jesus, Nº 40 - Zumbi do Pacheco</strong><br>Jaboatão dos Guararapes - PE</p> 
+          <h2>Venha retirar ou <em>levamos até você</em></h2>
+          <p class="address"><strong>Av. Bom Jesus, Nº 40 - Zumbi do Pacheco</strong><br>Jaboatão dos Guararapes - PE</p>
           <div class="contact-buttons">
-          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Bom%20Jesus%2C%2040%20-%20Zumbi%20do%20Pacheco%2C%20Jaboat%C3%A3o%20dos%20Guararapes%20-%20PE" target="_blank" rel="noopener">
-           Abrir no Google Maps
-          </a>
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Bom%20Jesus%2C%2040%20-%20Zumbi%20do%20Pacheco%2C%20Jaboat%C3%A3o%20dos%20Guararapes%20-%20PE" target="_blank" rel="noopener">
+              Abrir no Google Maps
+            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -524,7 +581,7 @@
         <a href="#encomendas">Encomendas</a>
         <a href="https://www.instagram.com/amorimdocesrecife/" target="_blank" rel="noopener">Instagram</a>
       </div>
-      <img class="footer-logo" src="assets/logo-amorin.webp" alt="Logomarca Amor'in Doces">
+      <img class="footer-logo" src="assets/logo-amorin.webp" alt="Logomarca Amor'in Doces" width="68" height="68" loading="lazy" decoding="async">
       <small>© <span id="year"></span> Amor'in Doces. Todos os direitos reservados.</small>
     </div>
   </footer>
@@ -535,9 +592,10 @@
       <path d="M12.004 2C6.486 2 2 6.486 2 12.004c0 1.762.459 3.485 1.331 5.004L2 22l5.126-1.344A9.96 9.96 0 0 0 12.004 22C17.522 22 22 17.514 22 12.004 22 6.486 17.522 2 12.004 2zm0 18.181c-1.519 0-3.005-.408-4.303-1.179l-.309-.184-3.042.798.812-2.965-.201-.32a8.155 8.155 0 0 1-1.253-4.327c0-4.513 3.671-8.185 8.196-8.185 4.514 0 8.186 3.672 8.186 8.185 0 4.513-3.672 8.177-8.186 8.177z"/>
     </svg>
   </a>
-    <!-- BOTÃO FLUTUANTE DA SACOLINHA -->
-  <button class="cart-fab" id="cart-fab" type="button" aria-label="Abrir sacolinha de pedidos">
-    <span>🛍️</span>
+
+  <!-- BOTÃO FLUTUANTE DA SACOLINHA -->
+  <button class="cart-fab" id="cart-fab" type="button" aria-label="Abrir sacolinha de pedidos" aria-controls="cart-drawer" aria-expanded="false">
+    <span aria-hidden="true">🛍️</span>
     <span class="cart-badge" id="cart-count">0</span>
   </button>
 
@@ -545,23 +603,26 @@
   <div class="cart-overlay" id="cart-overlay" hidden></div>
 
   <!-- GAVETA DA SACOLINHA -->
-  <aside class="cart-drawer" id="cart-drawer" aria-label="Sacolinha de pedidos" aria-hidden="true">
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Sacolinha de pedidos" aria-hidden="true">
     <div class="cart-header">
       <div>
         <strong>Seu pedido</strong>
         <span>Amor'in Doces</span>
       </div>
-      <button class="cart-close" id="cart-close" type="button" aria-label="Fechar sacolinha">×</button>
+      <div class="cart-header-actions">
+        <button class="cart-clear" id="cart-clear" type="button" hidden>Limpar</button>
+        <button class="cart-close" id="cart-close" type="button" aria-label="Fechar sacolinha">×</button>
+      </div>
     </div>
 
     <div class="cart-items" id="cart-items">
       <p class="cart-empty">Sua sacolinha ainda está vazia.<br>Escolha seus doces favoritos no cardápio.</p>
     </div>
 
-       <div class="cart-footer">
+    <div class="cart-footer">
       <div class="cart-field">
         <label for="customer-name">Seu nome</label>
-        <input type="text" id="customer-name" placeholder="Ex.: Maria Silva">
+        <input type="text" id="customer-name" placeholder="Ex.: Maria Silva" autocomplete="name">
       </div>
 
       <div class="cart-field">
@@ -576,6 +637,7 @@
             <span>Uber Flash (por conta do cliente)</span>
           </label>
         </div>
+        <p class="field-hint" id="delivery-hint" hidden>O valor da corrida é pago à parte diretamente pelo cliente.</p>
       </div>
 
       <div class="cart-field">
@@ -594,6 +656,7 @@
             <span>Cartão de crédito (com acréscimo)</span>
           </label>
         </div>
+        <p class="field-hint" id="payment-hint" hidden>Pagamentos no cartão de crédito têm acréscimo da maquininha.</p>
       </div>
 
       <div class="cart-field">
@@ -614,9 +677,6 @@
 
   <!-- AVISO RÁPIDO AO ADICIONAR ITEM -->
   <div class="cart-toast" id="cart-toast" role="status" aria-live="polite"></div>
-
-
-
 
   <script src="script.js"></script>
 </body>
